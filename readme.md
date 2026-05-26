@@ -1,7 +1,6 @@
-# 🛠️ STM32 Personal Reference Guide
+# 🛠️ STM32  Reference Guide
 
-> **My go-to cheat sheet for STM32CubeIDE — copy-paste snippets, CubeMX configs, and wiring notes for every peripheral I use regularly.**
-
+ 
 ---
 
 ## 🧭 Table of Contents
